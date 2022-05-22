@@ -35,6 +35,3 @@
 
 * 臉書原貼文 -- 
 https://www.facebook.com/ccckmit/posts/pfbid0Fsbn7X3gFSXa8CN5BfgQ9CA8jrS1mZWqZBN4u9jrvLzzy94wVJ8R8TSWEgoLFJa3l
-
-* 臉書原貼文 -- 
-https://www.facebook.com/ccckmit/posts/pfbid027FJqT7M3oFz39bnahaA82bs8ayzkxBLp8CLP1s5xKGtmJLj1QFfgqjJYaKWQSU3cl
