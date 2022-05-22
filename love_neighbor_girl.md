@@ -22,4 +22,4 @@
 
 否則，我的青少年時期，會不會變得很美好呢？
 
-
+* 臉書原貼文 -- https://www.facebook.com/ccckmit/posts/pfbid0pDcRvwtDnKDH77snMNje6N36kTthXcdUxFVWJKa2MtRYPnUTEbbaYMr3cYH6buEul
