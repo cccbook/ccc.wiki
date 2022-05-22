@@ -27,7 +27,5 @@
 但是從那之後，我怕老爸看到，就比較少偷偷看了 ...
 
 
-* 臉書原貼文 -- 
-
-https://www.facebook.com/ccckmit/posts/pfbid02T4JowNuuAvN1rDhw7FUBCxJ8VjUeD5yNq1j8pmLHsfFnMw3qFKcjJ3ofsLxdD13Wl
+* 臉書原貼文 -- https://www.facebook.com/ccckmit/posts/pfbid02T4JowNuuAvN1rDhw7FUBCxJ8VjUeD5yNq1j8pmLHsfFnMw3qFKcjJ3ofsLxdD13Wl
 
