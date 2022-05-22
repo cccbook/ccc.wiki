@@ -27,3 +27,7 @@
 所以，我的第一次性經驗，應該算是給了老松國小的爬竿 ...
 
 對不起了，竿子！
+
+
+* 臉書原貼文 -- 
+https://www.facebook.com/ccckmit/posts/pfbid0qU8MYkfg4MfWzUwpXDmMyXFK2y3nKRyXfVsFX9TLhzWwLphC6v8fjZeNHiMj88kal
