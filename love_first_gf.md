@@ -17,3 +17,6 @@
 不過，在救國團回來的火車上，有個團內的女生和我一起坐回板橋站，發現兩人住的地方還很近，結果她成了我的第一任女友。
 
 
+
+* 臉書原貼文 -- 
+https://www.facebook.com/ccckmit/posts/pfbid02jbpyG21mq2wAufB3LmfwxHsVN4K6EhzxQNpziTtHQQ5uJypMHe7MMKpUxz7PTaRZl
