@@ -36,3 +36,7 @@
 
 這大概就是我的第二次戀愛吧！
 
+
+* 臉書原貼文 -- 
+
+https://www.facebook.com/ccckmit/posts/pfbid02tmgTX1aCzAw2aknvLV9cAcABgyRyVVPdJvPxDH2Szt8Eb3SG8SveDbg18Rde3yKgl
