@@ -29,3 +29,7 @@
 就這樣，我撐過了國中的悲慘生活，進到了成功高中！
 
 上高中之後，雖然有考試，但卻不會被打。我的生活，也開始變得有意義了一些 ...
+
+
+* 臉書原貼文 -- 
+https://www.facebook.com/ccckmit/posts/pfbid027FJqT7M3oFz39bnahaA82bs8ayzkxBLp8CLP1s5xKGtmJLj1QFfgqjJYaKWQSU3cl
