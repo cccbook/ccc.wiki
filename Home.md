@@ -1,1 +1,3 @@
-Welcome to the ccc wiki!
+# 我的程式人生
+
+* [戀愛篇](loving)
