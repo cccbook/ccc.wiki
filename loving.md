@@ -8,4 +8,4 @@
 6. [高中的生活](love_high_school)
 7. [交通大學](love_nctu)
 8. [VHS 錄放影機](love_vhs)
-9. [AV的科技史](love_av)
+9. [AV 的科技史](love_av)
