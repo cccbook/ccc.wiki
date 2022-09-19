@@ -1,6 +1,7 @@
 # 我的程式人生
 
 * [前言](preface)
+* [童年篇](child)
 * [戀愛篇](loving)
 * [求學篇](school)
 * [教書篇](teach)
