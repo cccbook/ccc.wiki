@@ -1,13 +1,9 @@
 # 我的程式人生
 
+* [前言](preface)
 * [戀愛篇](loving)
 * [求學篇](school)
-* [工作篇](job)
-
-<!--
-
-* [數學篇](math)
-* [科技篇](technology)
+* [教書篇](teach)
 * [程式篇](code)
-* [教學篇](teach)
--->
+* [科技篇](tech)
+
