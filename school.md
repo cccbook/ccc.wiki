@@ -1,4 +1,5 @@
 # 求學篇
 
 * [我的博士班低潮期](school_doctordown)
+* [研究生一定要知道的秘密](student_must_know)
 
