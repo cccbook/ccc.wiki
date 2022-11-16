@@ -1,0 +1,22 @@
+# 賈伯斯、IBM PC 與台灣的電腦產業
+
+1976年4月，[史蒂夫·賈伯斯](https://zh.wikipedia.org/wiki/%E5%8F%B2%E8%92%82%E5%A4%AB%C2%B7%E4%B9%94%E5%B8%83%E6%96%AF)、[斯蒂夫·沃茲尼亞克](https://zh.wikipedia.org/wiki/%E6%96%AF%E8%92%82%E5%A4%AB%C2%B7%E6%B2%83%E5%85%B9%E5%B0%BC%E4%BA%9A%E5%85%8B)和[羅納德·韋恩](https://zh.wikipedia.org/wiki/%E7%BD%97%E7%BA%B3%E5%BE%B7%C2%B7%E9%9F%A6%E6%81%A9)創立了蘋果公司，第一款推出的個人電腦是 [Apple I](https://zh.wikipedia.org/wiki/Apple_I) ，這款電腦雖然銷售只有幾台，但卻引出後來大賣的 [Apple II](https://en.wikipedia.org/wiki/Apple_II) 。
+
+![](https://zh.wikipedia.org/wiki/File:Apple_I_Computer.jpg)
+
+Apple II 推出之後，《個人電腦》這個在大型電腦龍頭 IBM 眼中只是玩具的裝置，卻成為席捲全球的重要科技產品。 Apple 也因此成為重要的科技公司。
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Apple_II_typical_configuration_1977.png/330px-Apple_II_typical_configuration_1977.png)
+
+IBM 覺得《個人電腦》只是個玩具，並非重要的產品，但卻又不想看著 Apple 長大成為 IBM 的對手，於是設計了一組《個人電腦架構》，並在 1981 年釋出。
+
+這個在唐·埃斯特利奇領導下的12人小組用了約一年的時間研製出了IBM PC。為了達到這個目的他們首先決定使用現成的、不同[原始裝置製造商](https://zh.wikipedia.org/wiki/OEM)的元件。這個做法與IBM過去始終研製自己的元件的做法相反。其次他們決定使用[開放結構](https://zh.wikipedia.org/wiki/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E7%BB%93%E6%9E%84)，這樣其它生產商可以生產和出售相容的元件和軟體。
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/IBM_PC-IMG_7271_%28transparent%29.png/375px-IBM_PC-IMG_7271_%28transparent%29.png)
+
+IBM 還出售其《IBM PC技術參考資料》，這份資料中包括一段[ROM](https://zh.wikipedia.org/wiki/%E5%8F%AA%E8%AF%BB%E5%AD%98%E5%82%A8%E5%99%A8)[BIOS](https://zh.wikipedia.org/wiki/BIOS)[原始碼](https://zh.wikipedia.org/wiki/%E6%BA%90%E4%BB%A3%E7%A0%81)。[[1]](https://zh.wikipedia.org/zh-tw/IBM_PC#cite_note-1)[[2]](https://zh.wikipedia.org/zh-tw/IBM_PC#cite_note-2)。
+
+其它生產商很快就[逆向分析](https://zh.wikipedia.org/wiki/%E9%80%86%E5%90%91%E5%B7%A5%E7%A8%8B)了BIOS的程式，發展了其自己的、不侵犯著作權的拷貝。1982年6月[哥倫比亞資料產品公司](https://zh.wikipedia.org/w/index.php?title=%E5%93%A5%E4%BC%A6%E6%AF%94%E4%BA%9A%E6%95%B0%E6%8D%AE%E4%BA%A7%E5%93%81%E5%85%AC%E5%8F%B8&action=edit&redlink=1)（Columbia Data Products）推出了第一台IBM PC相容機。1982年11月[康柏電腦](https://zh.wikipedia.org/wiki/%E5%BA%B7%E6%9F%8F%E9%9B%BB%E8%85%A6)宣布發展出第一台IBM PC相容的可攜式電腦[Compaq Portable](https://zh.wikipedia.org/w/index.php?title=Compaq_Portable&action=edit&redlink=1)（1983年3月出產）。
+
+
+
