@@ -1,4 +1,4 @@
-# 賈伯斯、IBM PC 與台灣的電腦產業
+# 賈伯斯、IBM PC 的 BIOS 與台灣的電腦產業
 
 1976年4月，[史蒂夫·賈伯斯](https://zh.wikipedia.org/wiki/%E5%8F%B2%E8%92%82%E5%A4%AB%C2%B7%E4%B9%94%E5%B8%83%E6%96%AF)、[斯蒂夫·沃茲尼亞克](https://zh.wikipedia.org/wiki/%E6%96%AF%E8%92%82%E5%A4%AB%C2%B7%E6%B2%83%E5%85%B9%E5%B0%BC%E4%BA%9A%E5%85%8B)和[羅納德·韋恩](https://zh.wikipedia.org/wiki/%E7%BD%97%E7%BA%B3%E5%BE%B7%C2%B7%E9%9F%A6%E6%81%A9)創立了蘋果公司，第一款推出的個人電腦是 [Apple I](https://zh.wikipedia.org/wiki/Apple_I) ，這款電腦雖然銷售只有幾台，但卻引出後來大賣的 [Apple II](https://en.wikipedia.org/wiki/Apple_II) 。
 
