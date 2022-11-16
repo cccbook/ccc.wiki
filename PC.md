@@ -58,7 +58,36 @@ code    ends                    ; .code 段結束
 end                             ; 程式結束點
 ```
 
-有了 BIOS，微軟和台灣廠商才能分別去開發軟硬體，而不需要一起研發，於是兩個產業就能獨立的發展而不需要硬綁在一起了！
+於是螢幕製造商就不需要和微軟溝通，只要能支援 BIOS 規格就行了。
+
+接著看看 INT 13H 讀寫磁碟功能的程式範例：
+
+```
+   [ORG 7c00h]   ; code starts at 7c00h
+   xor ax, ax    ; make sure ds is set to 0
+   mov ds, ax
+   cld
+   ; start putting in values:
+   mov ah, 2h    ; int13h function 2
+   mov al, 63    ; we want to read 63 sectors
+   mov ch, 0     ; from cylinder number 0
+   mov cl, 2     ; the sector number 2 - second sector (starts from 1, not 0)
+   mov dh, 0     ; head number 0
+   xor bx, bx    
+   mov es, bx    ; es should be 0
+   mov bx, 7e00h ; 512bytes from origin address 7c00h
+   int 13h
+   jmp 7e00h     ; jump to the next sector
+   
+   ; to fill this sector and make it bootable:
+   times 510-($-$$) db 0 
+   dw 0AA55h
+```
+
+有了 INT 13H ，硬碟製造商也不需要和微軟商量，就能自行生產與改進硬碟科技了。
+
+
+BIOS 是切開軟硬體的關鍵，有了 BIOS 微軟、硬碟廠商、台灣的主機板製造商才能分別去開發軟硬體，而不需要一起研發，於是各個 IBM PC 的相關產業就能獨立的發展而不需要硬綁在一起了！
 
 
 
