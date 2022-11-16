@@ -30,4 +30,37 @@ IBM PC 規格中的 [BIOS](https://zh.wikipedia.org/zh-tw/BIOS) 規格被公開�
 
 IBM PC 的 BIOS 掌控在 [Phoenix 鳳凰科技](https://www.104.com.tw/company/dbaijuo) 手上，然後軟體作業系統被微軟買下的 DOS 搶到，而硬體則被美商《康柏》與台灣的宏碁等公司等搶到，這些公司都使用 Intel 的 80x86 系列處理器，於是形成了 Microsoft+Intel+Taiwan 的 MIT 三足鼎立產業鏈。
 
+## BIOS 與 DOS
+
+BIOS 到底是甚麼？可以將軟硬體切開得如此徹底呢？
+
+我大學時期親身體驗過這個技術，很清楚 BIOS 的功效。
+
+只要看一下《施威銘》寫的 [DOS技術手冊(一)(二)(三)](http://album.udn.com/tchcvsdp/photo/2482162?f_number=2) ，其實就能理解箇中奧妙了。
+
+![](https://g.udn.com.tw/community/img/PSN_PHOTO/tchcvsdp/f_2482162_1.JPG)
+
+以下是一段可以在 IBM PC 下印出 "Hello!" 的組合語言，其中的 int 21h 是 DOS 的系統呼叫，其實就是呼叫 BIOS 提供的系統函數。
+
+```
+code segment                    ; start    段開始位址
+assume cs:code,ds:code          ; 設定程式段及資料段
+org 100h                        ; 起始位址
+
+start: jmp begin                ; 程式進入點
+    msg db 'Hello!$'            ; 要印出的訊息
+begin: mov dx,offset msg        ; 設定參數 ds:dx = 字串起點
+    mov ah,9                    ; 設定9號服務
+    int 21h                     ; 進行DOS系統呼叫
+    mov ax,4c00h                ; 設定4C號服務
+    int 21h                     ; 進行DOS系統呼叫
+code    ends                    ; .code 段結束
+end                             ; 程式結束點
+```
+
+有了 BIOS，微軟和台灣廠商才能分別去開發軟硬體，而不需要一起研發，於是兩個產業就能獨立的發展而不需要硬綁在一起了！
+
+
+
+
 
