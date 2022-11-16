@@ -18,5 +18,8 @@ IBM 還出售其《IBM PC技術參考資料》，這份資料中包括一段[ROM
 
 其它生產商很快就[逆向分析](https://zh.wikipedia.org/wiki/%E9%80%86%E5%90%91%E5%B7%A5%E7%A8%8B)了BIOS的程式，發展了其自己的、不侵犯著作權的拷貝。1982年6月[哥倫比亞資料產品公司](https://zh.wikipedia.org/w/index.php?title=%E5%93%A5%E4%BC%A6%E6%AF%94%E4%BA%9A%E6%95%B0%E6%8D%AE%E4%BA%A7%E5%93%81%E5%85%AC%E5%8F%B8&action=edit&redlink=1)（Columbia Data Products）推出了第一台IBM PC相容機。1982年11月[康柏電腦](https://zh.wikipedia.org/wiki/%E5%BA%B7%E6%9F%8F%E9%9B%BB%E8%85%A6)宣布發展出第一台IBM PC相容的可攜式電腦[Compaq Portable](https://zh.wikipedia.org/w/index.php?title=Compaq_Portable&action=edit&redlink=1)（1983年3月出產）。
 
+台灣的廠商，像是宏碁電腦，1981年就在研發自己的單板電腦 [小教授一號](https://zh.m.wikipedia.org/zh-tw/%E5%B0%8F%E6%95%99%E6%8E%88%E4%B8%80%E5%8F%B7) ，之後還推出了 [模仿 Apple II 的小教授二號機型](https://zh.m.wikipedia.org/zh-tw/%E5%B0%8F%E6%95%99%E6%8E%88%E4%BA%8C%E5%8F%B7)。
+
+宏碁電腦的創辦人施振榮，在一九八二年的拉斯維加斯的 Comdex Show 裡，看到康柏一個沒沒無名的公司，因為做一個 IBM PC 相容電腦而造成轟動，於是回國後就宏碁就開始做 IBM PC，在一九八四年年底就推出了產品。
 
 
