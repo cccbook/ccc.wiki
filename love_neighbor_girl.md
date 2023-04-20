@@ -1,8 +1,14 @@
 ## 鄰居大姊姊
 
-在我五歲的時候，總是到處去鄰居小朋友家玩，鄰居小朋友也常來我家玩。
+在我五歲的時候，總是去鄰居小朋友家玩，鄰居小朋友也常來我家玩。
 
-有一天，我跑到隔壁，卻被鄰居 16 歲的漂亮大姊姊叫住，她說進來我有好吃的給你，於是我進去了，她也拿了東西給我吃。
+有一天，我跑到隔壁，卻被鄰居 16 歲的漂亮大姊姊叫住
+
+她說：
+
+> 進來我有好吃的給你
+
+於是我進去了，她也拿了東西給我吃。
 
 就在我享受美食的時候，大姊姊把門扣上了，而且還把燈給關了。
 
@@ -22,4 +28,4 @@
 
 否則，我的青少年時期，會不會變得很美好呢？
 
-* 臉書原貼文 -- https://www.facebook.com/ccckmit/posts/pfbid0pDcRvwtDnKDH77snMNje6N36kTthXcdUxFVWJKa2MtRYPnUTEbbaYMr3cYH6buEul
+* 臉書原貼文 -- https://www.facebook.com/ccckmit/posts/pfbid04g6bFyJFC6mDGUVFR9LRJZvpfNgGNaNwNT4Jo2vsZY1x28Mxrg745QkXeVP5DPEwl
