@@ -6,11 +6,11 @@
 
 但是，我所搶的遊樂器材，不太有人跟我搶，因為我搶的是爬竿。
 
-我的班上有三位同學，固定下課都會去搶爬竿，一下課就衝過去，三分鐘後到達竿頂，夾在上面直到打上課鐘，打鐘完趕快衝回教室，樂此不疲！
+我的班上有三位同學，固定下課都會去搶爬竿，一下課就衝過去，三分鐘後到達竿頂，夾在上面直到打上課鐘，打完鐘趕快衝回教室，樂此不疲！
 
 為何那麼喜歡爬竿呢？
 
-這是因為，有一次爬竿的時候我發現，在上面雙腿夾緊時，非常的舒服，超級舒服，那種感覺令我著迷 ...
+這是因為，有一次爬竿的時候我發現，在上面夾緊雙腿時，非常的舒服，超級舒服，那種感覺令我著迷 ...
 
 所以我想，另外那兩位同學，應該是和我有同樣的感受！
 
@@ -28,6 +28,6 @@
 
 對不起了，竿子！
 
+----
 
-* 臉書原貼文 -- 
-https://www.facebook.com/ccckmit/posts/pfbid0qU8MYkfg4MfWzUwpXDmMyXFK2y3nKRyXfVsFX9TLhzWwLphC6v8fjZeNHiMj88kal
+[臉書原貼文](https://www.facebook.com/ccckmit/posts/pfbid0qU8MYkfg4MfWzUwpXDmMyXFK2y3nKRyXfVsFX9TLhzWwLphC6v8fjZeNHiMj88kal)
