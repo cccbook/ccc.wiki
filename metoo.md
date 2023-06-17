@@ -30,4 +30,6 @@ metoo 事件之後，我一直會想到
 雖然這種《預告=>同意=>行動》的方式，有時可能會《不浪漫，讓女方覺得你沒有男人的魄力》等等缺點，但我覺得和《性騷擾所造成的傷害》與《被控性騷擾所造成的傷害》而言，應該還是一個比較好的方式 ...
 
 
-[臉書原貼文](https://www.facebook.com/ccckmit/posts/pfbid02p8G6TPH2dA8MLYMFLSjM2oKoixb854sVp7rVEWQtTRW78Nx5sAPrtm8T2t5HMzrAl)
+* [臉書原貼文](https:www.facebook.com/ccckmit/posts/pfbid02p8G6TPH2dA8MLYMFLSjM2oKoixb854sVp7rVEWQtTRW78Nx5sAPrtm8T2t5HMzrAl)
+    * 回應精選：我們需要一個不會被當性騷擾又不失社會禮儀的底線
+
