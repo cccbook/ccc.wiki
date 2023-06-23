@@ -1,1 +1,1 @@
-[陳鍾誠](http://www.nqu.edu.tw/educsie/index.php?act=blog&code=list&ids=4)
+作者： [陳鍾誠](http://www.nqu.edu.tw/educsie/index.php?act=blog&code=list&ids=4)
