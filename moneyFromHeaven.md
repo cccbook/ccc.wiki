@@ -8,3 +8,4 @@
 6. [銀行家](money_ch6)
 7. [完結篇](money_ch7)
 
+![](./img/king.jpg)
