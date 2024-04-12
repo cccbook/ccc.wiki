@@ -1,4 +1,4 @@
-* https://www.facebook.com/ccckmit/posts/pfbid02TwG5ZkXKfKHDFV9UnBcY3FKEEnz8A32c98bHeZA52tH8FNcKKXhUh38PbXsoPXuCl
+https://www.facebook.com/ccckmit/posts/pfbid02TwG5ZkXKfKHDFV9UnBcY3FKEEnz8A32c98bHeZA52tH8FNcKKXhUh38PbXsoPXuCl
 
 幾年前，我常覺得台灣的學校，偏重理論，幾乎沒有實務，連實驗課常常都省略掉。
 
@@ -26,7 +26,9 @@
 
 畢竟，國英數理化這些理論能力，只要紙和筆就能在腦袋中完成，簡單、方便、又有效 ...
 
-* https://www.facebook.com/ccckmit/posts/pfbid0Tk1hAs3bdejbhnVr6uZEMiWBZvLWhhFskx2CWmQM6EAiUGQ21WimYXEHKguTqcosl
+----
+
+https://www.facebook.com/ccckmit/posts/pfbid0Tk1hAs3bdejbhnVr6uZEMiWBZvLWhhFskx2CWmQM6EAiUGQ21WimYXEHKguTqcosl
 
 我發現
 
