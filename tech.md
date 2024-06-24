@@ -2,3 +2,4 @@
 
 * [AV 的科技史](AV_tech)
 * [賈伯斯、IBM PC 與台灣的電腦產業](PC)
+* [AI 新世界與當年 web 的對比](ai_web)
