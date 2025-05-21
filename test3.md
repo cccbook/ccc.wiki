@@ -85,7 +85,10 @@
 我想，這是我不想交給 AI 完成的事情 ...
 
 
+## 參考文獻
 
+* [維基百科:圖靈測試](https://zh.wikipedia.org/zh-tw/%E5%9B%BE%E7%81%B5%E6%B5%8B%E8%AF%95)
+* [維基百科:恐怖谷理論](https://zh.wikipedia.org/zh-tw/%E6%81%90%E6%80%96%E8%B0%B7%E7%90%86%E8%AE%BA)
 
 
 
