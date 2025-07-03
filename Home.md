@@ -7,5 +7,8 @@
 * [教書篇](teach)
 * [程式篇](code)
 * [科技篇](tech)
+* [家人篇](family)
+* [寫作篇](writing)
+* [老年篇](old)
 * [日常想法](daily)
 
