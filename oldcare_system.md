@@ -40,5 +40,5 @@ c. 住宿式機構：
 
 * [長照的 Youtube 相關影片](https://www.youtube.com/playlist?list=PLZGnAhii0wHxxa98H-weeyJRh32WfNzLk)
 * [居服必備5大寶物](https://www.youtube.com/watch?v=2Zkpvp5MiAA) : 口罩，手套（悠康牌 PVC手套加厚款），圍裙 （一定要要口袋可以放手套），拖鞋，包包 
-    * 濕紙巾，面紙，毛巾....
+    * 濕紙巾，面紙，毛巾.... 護腰護腕
 * [金門松柏園： 服務對象：設籍並實際居住金門縣滿1年以上，且符合下列條件之一者，並以無精神疾病或法定傳染病者為優先](https://social.kinmen.gov.tw/cp.aspx?n=BF592E7886E5B8BA)
